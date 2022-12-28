@@ -59,13 +59,13 @@ SL NO. | ELECRTICAL COMPONENTS | MECHANICAL COMPONENTS | MECHANISM/WORKING PRINC
 1 |   |   |   |   |  
   |   |   |   |   |  
   |   |   |   |   |  
-2 |   |   |   |   |  
+2 |   |   |Automatic Baby Cradle is a smart cradle that swings automatically for five minutes when baby cries by detecting the baby crying voice the send SMS message to mother mobile and playing the electric music bed bell to calm the baby |   |  
+  |   |   |   |   |
+  |   |   |   |   |  
+3 |   |   |sound sensor works similar to our ears our ears have a diaphragm which converts the detected vibration and converts it in signal. similarly  sound sensors convert the vibration into audio signal(V and I proportional) with the help of microphone.    |   |  
   |   |   |   |   |  
   |   |   |   |   |  
-3 |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-4 |   |   |   |   |  
+4 |   |   |electric motor which is connected to the cradle with the help of crank which rotates 360 and supporting links   |   |  
   |   |   |   |   |  
   |   |   |   |   |  
 
