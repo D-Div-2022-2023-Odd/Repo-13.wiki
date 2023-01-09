@@ -61,7 +61,7 @@ SL NO. | ELECRTICAL COMPONENTS | MECHANICAL COMPONENTS | MECHANISM/WORKING PRINC
   |   |   |   |   |  
 2 |Power source, armature coil, Armature core   |Commutator, field magnet, brushes and Axle   |Automatic Baby Cradle is a smart cradle that swings automatically for five minutes when baby cries by detecting the baby crying voice the send SMS message to mother mobile and playing the electric music bed bell to calm the baby |Gear motor, Buzzer, Servo motor, Sound sensor, Moisture sensor.|https://www.youtube.com/watch?v=xsSF5-ArMhQ&t=113s   
   |   |   |   |   |https://www.youtube.com/watch?v=grwsxXAPO7A
-  |   |   |   |   |  
+  |   |   |   |   | https://www.youtube.com/watch?v=39aRUJq48k8
 3 |  Onboard LEDS, Potentiometer, Voltage comparator and microphone | Controller, motor, sensor, power supply  |sound sensor works similar to our ears our ears have a diaphragm which converts the detected vibration and converts it in signal. similarly  sound sensors convert the vibration into audio signal(V and I proportional) with the help of microphone.    |Security system, Spy circuit, Home Automation, Robotics, sound amplifier, sound level recognition.|https://www.youtube.com/watch?v=39aRUJq48k8 
   |   |   |   |   |   |https://youtu.be/xsSF5-ArMhQ    
   |   |   |   |   |   |https://youtu.be/uNbl2sE0ENk
