@@ -69,7 +69,7 @@ SL NO. | ELECRTICAL COMPONENTS | MECHANICAL COMPONENTS | MECHANISM/WORKING PRINC
   |   |   |   |   |   |
 4 | Power source, armature coil, Armature core  | Commutator, field magnet, brushes and Axle  |electric motor which is connected to the cradle with the help of crank which rotates 360 and supporting links   | Motor, crank=> helps to oscillate the swing. Linkages=> Linkages are used for safety and smooth motion of swing.|https://www.youtube.com/watch?v=ai9rj6qB2hY 
   |   |   |   |   | https://www.youtube.com/watch?v=YksRaSNYT_g 
-  |   |   |   |   |  
+  |   |   |   |   | https://www.youtube.com/watch?v=uNbl2sE0ENk
 
 
 
