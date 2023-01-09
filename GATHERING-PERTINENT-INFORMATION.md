@@ -56,7 +56,7 @@ td
 
 SL NO. | ELECRTICAL COMPONENTS | MECHANICAL COMPONENTS | MECHANISM/WORKING PRINCIPLE | FUNCTIONS | LINKS
 -- | -- | -- | -- | -- | --
-1 |Sensor, LED, Electric mic, Electric battery, Microphone.  |   | E-baby craddle swing automatically when baby cries, for this it has a cry analyzing system which detects the baby cry voice and according the craddle swings till the baby stops crying.   |   |https://youtu.be/-0uQg6aaqcU  
+1 |Sensor, LED, Electric mic, Electric battery, Microphone.  |Motor, CAM, Frame Bearing, Shaft, Magnet.   | E-baby craddle swing automatically when baby cries, for this it has a cry analyzing system which detects the baby cry voice and according the craddle swings till the baby stops crying.   |   |https://youtu.be/-0uQg6aaqcU  
   |   |   |   |   |  
   |   |   |   |   |  
 2 |Power source, armature coil, Armature core   |Commutator, field magnet, brushes and Axle   |Automatic Baby Cradle is a smart cradle that swings automatically for five minutes when baby cries by detecting the baby crying voice the send SMS message to mother mobile and playing the electric music bed bell to calm the baby |Gear motor, Buzzer, Servo motor, Sound sensor, Moisture sensor.|https://www.youtube.com/watch?v=xsSF5-ArMhQ&t=113s   
