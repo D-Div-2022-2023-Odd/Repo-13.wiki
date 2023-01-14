@@ -458,5 +458,112 @@ PROBLEM DEFINATION:
 
 </html>
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 14">
+<link id=Main-File rel=Main-File
+href="file:///C:\Users\Dell\AppData\Local\Temp\msohtmlclip1\01\clip.htm">
+<link rel=File-List
+href="file:///C:\Users\Dell\AppData\Local\Temp\msohtmlclip1\01\clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-weight:700;}
+-->
+</style>
+</head>
+
+<body link=blue vlink=purple>
+
+TABLE 1.3 FUNCTIONS FROM DEISGNER PERSPECTIVE
+
+  |   |   |  
+-- | -- | -- | --
+SL.NO | Questions | Answers | Functions
+1 | Should the cradle have Alarm system ? | YES | YES
+2 | Sholud the craddle have moisture sensor or not ? | Yes the craddle should have a moisture sensor | YES
+3 | Would you like a storage space for storing toys? | Yes, a toy storage would be helpful. | YES
+4 | Would you like to be notified when the baby cries? | Yes it should provide notification via sound sensor. | YES
+5 | Should the craddle swing automatically when the baby cries? | Yes it should swing automatically and notify via soumd sensor. | YES
+6 | Would you like a notification when the craddle is wet ? | Yes the craddle should notify for wetness via moisture sensor. | YES
+
+Problem Definition :  Design an Automatic baby craddle machine which is supposed to be semi automatic. The machine should be portable and budget friendly, with an efficient battery backup support of 2-3 hours. The craddle should be able to hold a weight of 1-1.5 kgs with a height and depth that fits the baby . the craddle should provide a notification for dampness,baby cry etc.,.. via sound sensor and moisture sensor . The main functioning of the craddle machine should be to make the baby fall a sleep soundly. The craddle should be rectangular in shape with a toy storage unit.The cradle should be well ventilated.				
+
+</body>
+
+</html>
 
 
