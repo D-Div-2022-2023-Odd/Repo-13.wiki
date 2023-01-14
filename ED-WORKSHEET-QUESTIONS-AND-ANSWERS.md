@@ -305,7 +305,7 @@ SL.NO | Questions | Answers | Objective
 5 | What   should be the weight of the craddle machine? | The   machine should be carriable from place to place manually. | Yes
 6 | Should the cradle be a closed   one? | The   craddle should be well ventilated for the baby. | Yes
 
-PROBLEM DEFINITION BASED ON OBJECTIVES 
+PROBLEM DEFINITION 
 
 The Baby cradle should be a semi automatic device with a height and depth that of the cradle should be good enough to hold the baby. The cradle would be preferably be in rectangular shape and also portable and it should have proper ventilation
 
@@ -456,9 +456,10 @@ TABLE 1.3 CONSTRAINTS FROM DESIGNER PERSPECTIVE
 4 | what   should be the sustainable weight the craddle can hold ? | The craddle should hold upto   1-1.5 kgs of weight | Yes
 5 | By   what time do you require the craddle machine? | Within 1-2 months | Yes
 
-PROBLEM DEFINATION BASED ON CONSTRAINTS
+PROBLEM DEFINITION
 
-The cradle should be budget friendly within a range of RS.4000 and consume minimum power with high efficiency . To handle the power cuts the cradle should come with a 2-3 hours battery backup and hold a weight of 1-1.5 kgs and the cradle should be built within a span of 1-2 months.
+
+The Baby cradle should be a semi automatic device with a height and depth that of the cradle should be good enough to hold the baby. The cradle would be preferably be in rectangular shape and also portable and it should have proper ventilationThe cradle should be budget friendly within a range of RS.4000 and consume minimum power with high efficiency . To handle the power cuts the cradle should come with a 2-3 hours battery backup and hold a weight of 1-1.5 kgs and the cradle should be built within a span of 1-2 months.
 
 </body>
 
@@ -566,41 +567,9 @@ SL.NO | Questions | Answers | Functions
 5 | Should the craddle swing automatically when the baby cries? | Yes it should swing automatically and notify via soumd sensor. | YES
 6 | Would you like a notification when the craddle is wet ? | Yes the craddle should notify for wetness via moisture sensor. | YES
 
-PROBLEM DEFINITION BASED ON FUNCTIONS
 
 
-The cradle should have a detection system that detects the baby cry and notifies the parents the cradle machine should also be able to sense the dampness of the diaper and notify the parent a toy storage and mainly a swinging function to facilitate the sound sleep of the baby.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-PROBLEM DEFINITION BASED ON FUNCTIONS,CONSTRAINTS AND OBJECTIVES
+PROBLEM DEFINITION 
 
 Design an Automatic baby cradle machine which is supposed to be semi automatic. The machine should be portable and budget friendly, with an efficient battery backup support of 2-3 hours. The cradle should be able to hold a weight of 1-1.5 kgs with a height and depth that fits the baby . The cradle should provide a notification for dampness, baby cry etc.,.. via sound sensor and moisture sensor . The main functioning of the cradle machine should be to make the baby fall a sleep soundly. The cradle should be rectangular in shape with a toy storage.
 
