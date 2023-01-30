@@ -64,11 +64,8 @@ td
 
   | SL.NO | SUBFUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4
 -- | -- | -- | -- | -- | -- | --
-  | 1 | REGULATED SWINGING | DC MOTOR |CRANK |  STEPPER     MOTOR |  SERVO MOTOR | 
-DC MOTOR
-CRANK
-STEPPER     MOTOR
-SERVO MOTOR
+  | 1 |REGULATED SWINGING|DC MOTOR![image](https://user-images.githubusercontent.com/120240659/215434173-64750ca6-e079-4f76-8ecd-4ec0193e159e.png)|CRANK![image](https://user-images.githubusercontent.com/120240659/215432293-6160cb46-b7bf-4c92-b45f-0ff4e78bd54a.png)|STEPPER MOTOR![image](https://user-images.githubusercontent.com/120240659/215433063-b2a94e32-b604-421f-b59c-a591408f295b.png)|SERVO MOTOR![image](https://user-images.githubusercontent.com/120240659/215434499-be6733f2-96a1-4699-9d14-ad438d1253d1.png)| 
+
   | 2 | MOBILITY | CASTER WHEELS | CASTER WHEELS | STAND | STAND | FOLDABLE STAND | FOLDABLE STAND | RUBBER WHEELS | RUBBER WHEELS
 CASTER WHEELS
 STAND
